@@ -1,0 +1,76 @@
+{
+  "checks": {
+    "input_integrity": "PASS",
+    "manifest_integrity": "PASS",
+    "cohort_reconciliation": "PASS",
+    "confusion_matrix_conservation": "PASS",
+    "locked_threshold": "PASS"
+  },
+  "configuration_hash": "d50157f49c323b30fb46e7bb42373e0d72a319a60bcec96ccfe27b8df77137bc",
+  "evaluation_unit": "window",
+  "rows": 144614025,
+  "positive_windows": 19239642,
+  "negative_windows": 125374383,
+  "prevalence": 0.13304132846036199,
+  "baseline_brier_score": 0.11534133338186406,
+  "baseline_log_loss": 0.3921275226994216,
+  "log_loss_epsilon": 1e-15,
+  "models": {
+    "xgb_probability": {
+      "brier_score": 0.2427783728088926,
+      "log_loss": 0.6857021642218346,
+      "mean_probability": 0.48279703886569264,
+      "minimum_probability": 0.00525269377976656,
+      "maximum_probability": 0.9979239702224731,
+      "brier_skill_score": -1.104868789795579
+    },
+    "lstm_probability": {
+      "brier_score": 0.4390615963925242,
+      "log_loss": 1.3223917485375893,
+      "mean_probability": 0.6608589549324815,
+      "minimum_probability": 1.3938819165559835e-06,
+      "maximum_probability": 0.9997661709785461,
+      "brier_skill_score": -2.806628409079593
+    },
+    "xgb_calibrated_probability": {
+      "brier_score": 0.1161888851279705,
+      "log_loss": 0.3769584764082857,
+      "mean_probability": 0.21351120387295305,
+      "minimum_probability": 0.00020735553909453615,
+      "maximum_probability": 0.9982085463892613,
+      "brier_skill_score": -0.0073482048564534885
+    },
+    "lstm_calibrated_probability": {
+      "brier_score": 0.17673973165065374,
+      "log_loss": 0.5271947697871785,
+      "mean_probability": 0.35376074134168445,
+      "minimum_probability": 2.011162609530409e-05,
+      "maximum_probability": 0.9865477859656705,
+      "brier_skill_score": -0.532319130259368
+    },
+    "ensemble_probability": {
+      "brier_score": 0.13532257697673208,
+      "log_loss": 0.4278510485241571,
+      "mean_probability": 0.2864409633566932,
+      "minimum_probability": 0.00016433558223149898,
+      "maximum_probability": 0.9890447072568886,
+      "brier_skill_score": -0.17323576040789734
+    }
+  },
+  "ensemble_classification": {
+    "threshold": 0.108,
+    "true_positive": 18292292,
+    "true_negative": 27679772,
+    "false_positive": 97694611,
+    "false_negative": 947350,
+    "accuracy": 0.3178949206344267,
+    "sensitivity": 0.9507605183090205,
+    "specificity": 0.22077693495010062,
+    "precision": 0.15770997868612804,
+    "negative_predictive_value": 0.9669072566917485,
+    "f1": 0.27054291744272546,
+    "balanced_accuracy": 0.5857687266295606,
+    "predicted_positive_rate": 0.8020446357122001
+  },
+  "elapsed_seconds": 29.10501946899967
+}

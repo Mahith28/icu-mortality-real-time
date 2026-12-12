@@ -104,3 +104,28 @@ metastore_db/
 
 # OS
 .DS_Store
+
+# Development backups and temporary files
+*.bak
+*.backup
+*.backup.*
+*_backup*
+*.before_*
+*.pre_*
+*.tmp
+*.old
+*.swp
+*~
+*.pid
+
+# Local research materials
+papers/
+kafka-data/
+external_validation/intermediate/
+external_validation/results/
+external_validation/test_*
+external_validation/verify_*
+external_validation/*audit*
+
+# Local research figures
+/figures/

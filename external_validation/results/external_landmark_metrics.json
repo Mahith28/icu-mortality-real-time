@@ -1,0 +1,363 @@
+{
+  "configuration_hash": "d50157f49c323b30fb46e7bb42373e0d72a319a60bcec96ccfe27b8df77137bc",
+  "evaluation_unit": "icu_stay",
+  "outcome": "hospital_mortality",
+  "source_windows": 144614025,
+  "represented_stays": 193716,
+  "landmark_hours": [
+    6,
+    24,
+    48
+  ],
+  "selection_rule": "latest prediction with window closing at or before landmark and ICU discharge strictly after landmark",
+  "freshness_minutes": 60,
+  "locked_threshold": 0.108,
+  "landmarks": {
+    "6": {
+      "landmark_hours": 6,
+      "represented_stays": 193716,
+      "ongoing_stays": 182353,
+      "ongoing_positive_stays": 15652,
+      "discharged_at_or_before_landmark": 11363,
+      "ongoing_without_prediction": 1718,
+      "ongoing_without_prediction_positive_stays": 89,
+      "available_stays": 180635,
+      "fresh_stays": 175794,
+      "stale_stays": 4841,
+      "availability_fraction": 0.9905787127165443,
+      "fresh_fraction_of_available": 0.9732000996484623,
+      "prediction_age_minutes_percentiles": {
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p95": 5.0,
+        "p99": 175.0,
+        "p100": 355.0
+      },
+      "analyses": {
+        "latest_available": {
+          "xgb_calibrated_probability": {
+            "stays": 180635,
+            "positive_stays": 15563,
+            "prevalence": 0.08615716776925846,
+            "auroc": 0.7810969312487644,
+            "average_precision": 0.3277703772379263,
+            "brier_score": 0.09344752431377512,
+            "log_loss": 0.31508938400096204,
+            "mean_probability": 0.20506075211248292
+          },
+          "lstm_calibrated_probability": {
+            "stays": 180635,
+            "positive_stays": 15563,
+            "prevalence": 0.08615716776925846,
+            "auroc": 0.7287808628495581,
+            "average_precision": 0.23935748198430679,
+            "brier_score": 0.14749589941984914,
+            "log_loss": 0.4499520389815134,
+            "mean_probability": 0.2979651183552969
+          },
+          "ensemble_probability": {
+            "stays": 180635,
+            "positive_stays": 15563,
+            "prevalence": 0.08615716776925846,
+            "auroc": 0.768300034134165,
+            "average_precision": 0.3193942967707628,
+            "brier_score": 0.11150548862589162,
+            "log_loss": 0.36368650995322743,
+            "mean_probability": 0.25337102255874616,
+            "threshold": 0.108,
+            "tp": 14454,
+            "tn": 53080,
+            "fp": 111992,
+            "fn": 1109,
+            "sensitivity": 0.9287412452611964,
+            "specificity": 0.3215566540661045,
+            "precision": 0.11430966578618541,
+            "npv": 0.9795345918913433,
+            "f1": 0.2035645628093994,
+            "accuracy": 0.3738699587566086,
+            "balanced_accuracy": 0.6251489496636504,
+            "predicted_positive_rate": 0.7000083040385308
+          }
+        },
+        "fresh_within_60_minutes": {
+          "xgb_calibrated_probability": {
+            "stays": 175794,
+            "positive_stays": 15105,
+            "prevalence": 0.08592443428103348,
+            "auroc": 0.7803854907171105,
+            "average_precision": 0.3232050267664296,
+            "brier_score": 0.09364020797006449,
+            "log_loss": 0.31545898985163223,
+            "mean_probability": 0.20500927627926427
+          },
+          "lstm_calibrated_probability": {
+            "stays": 175794,
+            "positive_stays": 15105,
+            "prevalence": 0.08592443428103348,
+            "auroc": 0.7284208154454147,
+            "average_precision": 0.2378015324343755,
+            "brier_score": 0.14733317589475126,
+            "log_loss": 0.44950493311066686,
+            "mean_probability": 0.29764758352634063
+          },
+          "ensemble_probability": {
+            "stays": 175794,
+            "positive_stays": 15105,
+            "prevalence": 0.08592443428103348,
+            "auroc": 0.7677173945763582,
+            "average_precision": 0.3158178660032718,
+            "brier_score": 0.1115357458594405,
+            "log_loss": 0.3637207158529662,
+            "mean_probability": 0.25318119604774403,
+            "threshold": 0.108,
+            "tp": 14025,
+            "tn": 51694,
+            "fp": 108995,
+            "fn": 1080,
+            "sensitivity": 0.9285004965243296,
+            "specificity": 0.321702170030307,
+            "precision": 0.11400585270687694,
+            "npv": 0.9795353772691098,
+            "f1": 0.20307692307692307,
+            "accuracy": 0.37384097295698376,
+            "balanced_accuracy": 0.6251013332773183,
+            "predicted_positive_rate": 0.6997963525490062
+          }
+        }
+      }
+    },
+    "24": {
+      "landmark_hours": 24,
+      "represented_stays": 193716,
+      "ongoing_stays": 131450,
+      "ongoing_positive_stays": 11997,
+      "discharged_at_or_before_landmark": 62266,
+      "ongoing_without_prediction": 172,
+      "ongoing_without_prediction_positive_stays": 20,
+      "available_stays": 131278,
+      "fresh_stays": 127400,
+      "stale_stays": 3878,
+      "availability_fraction": 0.9986915176873336,
+      "fresh_fraction_of_available": 0.9704596352778074,
+      "prediction_age_minutes_percentiles": {
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p95": 15.0,
+        "p99": 190.0,
+        "p100": 1435.0
+      },
+      "analyses": {
+        "latest_available": {
+          "xgb_calibrated_probability": {
+            "stays": 131278,
+            "positive_stays": 11977,
+            "prevalence": 0.09123387010771035,
+            "auroc": 0.7853557547146459,
+            "average_precision": 0.334243450614085,
+            "brier_score": 0.09040755643770057,
+            "log_loss": 0.3058902275640046,
+            "mean_probability": 0.19036629484875653
+          },
+          "lstm_calibrated_probability": {
+            "stays": 131278,
+            "positive_stays": 11977,
+            "prevalence": 0.09123387010771035,
+            "auroc": 0.7234354536566499,
+            "average_precision": 0.2242324658102416,
+            "brier_score": 0.16497475112345641,
+            "log_loss": 0.4976735819293332,
+            "mean_probability": 0.3418904730843878
+          },
+          "ensemble_probability": {
+            "stays": 131278,
+            "positive_stays": 11977,
+            "prevalence": 0.09123387010771035,
+            "auroc": 0.7674254843052247,
+            "average_precision": 0.3153955889385912,
+            "brier_score": 0.11628074279219655,
+            "log_loss": 0.3803092359567776,
+            "mean_probability": 0.2691588675312849,
+            "threshold": 0.108,
+            "tp": 11455,
+            "tn": 28582,
+            "fp": 90719,
+            "fn": 522,
+            "sensitivity": 0.9564164648910412,
+            "specificity": 0.23957888031114577,
+            "precision": 0.11211267054240805,
+            "npv": 0.982064321055525,
+            "f1": 0.200699074033517,
+            "accuracy": 0.30497874739103276,
+            "balanced_accuracy": 0.5979976726010935,
+            "predicted_positive_rate": 0.7783025335547464
+          }
+        },
+        "fresh_within_60_minutes": {
+          "xgb_calibrated_probability": {
+            "stays": 127400,
+            "positive_stays": 11729,
+            "prevalence": 0.09206436420722135,
+            "auroc": 0.784403546666251,
+            "average_precision": 0.33263567084762197,
+            "brier_score": 0.09111833635555683,
+            "log_loss": 0.30773781350571405,
+            "mean_probability": 0.19112682725899857
+          },
+          "lstm_calibrated_probability": {
+            "stays": 127400,
+            "positive_stays": 11729,
+            "prevalence": 0.09206436420722135,
+            "auroc": 0.7230687607343285,
+            "average_precision": 0.22441851577372687,
+            "brier_score": 0.16546820227630668,
+            "log_loss": 0.4991675777204384,
+            "mean_probability": 0.3433307902541428
+          },
+          "ensemble_probability": {
+            "stays": 127400,
+            "positive_stays": 11729,
+            "prevalence": 0.09206436420722135,
+            "auroc": 0.7667948029082419,
+            "average_precision": 0.3145386137359464,
+            "brier_score": 0.11687766723392981,
+            "log_loss": 0.38200148455152894,
+            "mean_probability": 0.27027288801647353,
+            "threshold": 0.108,
+            "tp": 11229,
+            "tn": 27249,
+            "fp": 88422,
+            "fn": 500,
+            "sensitivity": 0.9573706198311877,
+            "specificity": 0.2355733070518972,
+            "precision": 0.11268326459343107,
+            "npv": 0.9819813326606365,
+            "f1": 0.2016340456096247,
+            "accuracy": 0.30202511773940344,
+            "balanced_accuracy": 0.5964719634415424,
+            "predicted_positive_rate": 0.7821899529042387
+          }
+        }
+      }
+    },
+    "48": {
+      "landmark_hours": 48,
+      "represented_stays": 193716,
+      "ongoing_stays": 76960,
+      "ongoing_positive_stays": 8854,
+      "discharged_at_or_before_landmark": 116756,
+      "ongoing_without_prediction": 52,
+      "ongoing_without_prediction_positive_stays": 9,
+      "available_stays": 76908,
+      "fresh_stays": 74654,
+      "stale_stays": 2254,
+      "availability_fraction": 0.9993243243243243,
+      "fresh_fraction_of_available": 0.9706922556821137,
+      "prediction_age_minutes_percentiles": {
+        "p0": 0.0,
+        "p25": 0.0,
+        "p50": 0.0,
+        "p75": 0.0,
+        "p95": 10.0,
+        "p99": 200.0,
+        "p100": 2875.0
+      },
+      "analyses": {
+        "latest_available": {
+          "xgb_calibrated_probability": {
+            "stays": 76908,
+            "positive_stays": 8845,
+            "prevalence": 0.11500754147812971,
+            "auroc": 0.7722668180753994,
+            "average_precision": 0.3555979849420891,
+            "brier_score": 0.10271534765169989,
+            "log_loss": 0.3396002232524636,
+            "mean_probability": 0.19981657233199007
+          },
+          "lstm_calibrated_probability": {
+            "stays": 76908,
+            "positive_stays": 8845,
+            "prevalence": 0.11500754147812971,
+            "auroc": 0.7062637783119282,
+            "average_precision": 0.23327623152527277,
+            "brier_score": 0.17479017314514025,
+            "log_loss": 0.5223122635448926,
+            "mean_probability": 0.35473263156965984
+          },
+          "ensemble_probability": {
+            "stays": 76908,
+            "positive_stays": 8845,
+            "prevalence": 0.11500754147812971,
+            "auroc": 0.7533456180868311,
+            "average_precision": 0.33068788909595503,
+            "brier_score": 0.12681347756497585,
+            "log_loss": 0.40694639539377325,
+            "mean_probability": 0.2803729231355784,
+            "threshold": 0.108,
+            "tp": 8468,
+            "tn": 14907,
+            "fp": 53156,
+            "fn": 377,
+            "sensitivity": 0.9573770491803278,
+            "specificity": 0.21901767480128703,
+            "precision": 0.13741399454757885,
+            "npv": 0.9753336822821251,
+            "f1": 0.2403326285316948,
+            "accuracy": 0.30393457117595046,
+            "balanced_accuracy": 0.5881973619908074,
+            "predicted_positive_rate": 0.8012690487335518
+          }
+        },
+        "fresh_within_60_minutes": {
+          "xgb_calibrated_probability": {
+            "stays": 74654,
+            "positive_stays": 8691,
+            "prevalence": 0.11641707075307418,
+            "auroc": 0.770531928083943,
+            "average_precision": 0.3539144210726806,
+            "brier_score": 0.10381404763897556,
+            "log_loss": 0.3426044069189907,
+            "mean_probability": 0.20098829090817225
+          },
+          "lstm_calibrated_probability": {
+            "stays": 74654,
+            "positive_stays": 8691,
+            "prevalence": 0.11641707075307418,
+            "auroc": 0.7051318564235286,
+            "average_precision": 0.2336906386828262,
+            "brier_score": 0.17560922426466916,
+            "log_loss": 0.5244524963453631,
+            "mean_probability": 0.35666374715740107
+          },
+          "ensemble_probability": {
+            "stays": 74654,
+            "positive_stays": 8691,
+            "prevalence": 0.11641707075307418,
+            "auroc": 0.752024710916928,
+            "average_precision": 0.329626596813002,
+            "brier_score": 0.12777144597211396,
+            "log_loss": 0.4095063699327538,
+            "mean_probability": 0.2819395281577712,
+            "threshold": 0.108,
+            "tp": 8332,
+            "tn": 14099,
+            "fp": 51864,
+            "fn": 359,
+            "sensitivity": 0.9586929007018755,
+            "specificity": 0.2137410366417537,
+            "precision": 0.1384145125921988,
+            "npv": 0.9751694563563426,
+            "f1": 0.2419034070289024,
+            "accuracy": 0.3004661505076754,
+            "balanced_accuracy": 0.5862169686718146,
+            "predicted_positive_rate": 0.8063332172422107
+          }
+        }
+      }
+    }
+  },
+  "elapsed_seconds": 31.783128845003375
+}

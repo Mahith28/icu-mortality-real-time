@@ -1,0 +1,56 @@
+{
+  "configuration_hash": "d50157f49c323b30fb46e7bb42373e0d72a319a60bcec96ccfe27b8df77137bc",
+  "evaluation_unit": "window",
+  "rows": 144614025,
+  "prevalence": 0.13304132846036199,
+  "method": "exact descending ranking with tie-group accumulation",
+  "auprc_definition": "average_precision",
+  "models": {
+    "xgb_probability": {
+      "auroc": 0.750975337701547,
+      "average_precision": 0.35422297560697563,
+      "unique_scores": 21260040,
+      "positive_windows": 19239642,
+      "negative_windows": 125374383,
+      "elapsed_seconds": 17.020827970998653
+    },
+    "lstm_probability": {
+      "auroc": 0.6999693292470579,
+      "average_precision": 0.2611046510653299,
+      "unique_scores": 24653989,
+      "positive_windows": 19239642,
+      "negative_windows": 125374383,
+      "elapsed_seconds": 17.358745773999544
+    },
+    "xgb_calibrated_probability": {
+      "auroc": 0.750975337701547,
+      "average_precision": 0.35422297560697563,
+      "unique_scores": 21260040,
+      "positive_windows": 19239642,
+      "negative_windows": 125374383,
+      "elapsed_seconds": 18.742481707999104
+    },
+    "lstm_calibrated_probability": {
+      "auroc": 0.6999693292470579,
+      "average_precision": 0.2611046510653299,
+      "unique_scores": 24653989,
+      "positive_windows": 19239642,
+      "negative_windows": 125374383,
+      "elapsed_seconds": 19.079764647001866
+    },
+    "ensemble_probability": {
+      "auroc": 0.7389334592470159,
+      "average_precision": 0.3405039934434617,
+      "unique_scores": 144603733,
+      "positive_windows": 19239642,
+      "negative_windows": 125374383,
+      "elapsed_seconds": 21.042987323999114
+    }
+  },
+  "checks": {
+    "synthetic_reference_parity": "PASS",
+    "input_integrity": "PASS",
+    "ranking_count_conservation": "PASS"
+  },
+  "elapsed_seconds": 102.8445985469989
+}

@@ -1,0 +1,89 @@
+{
+  "configuration_hash": "d50157f49c323b30fb46e7bb42373e0d72a319a60bcec96ccfe27b8df77137bc",
+  "evaluation_unit": "prediction_window",
+  "rows": 144614025,
+  "positive_windows": 19239642,
+  "prevalence": 0.13304132846036199,
+  "calibration_bins": 20,
+  "calibration_bin_method": "equal_width",
+  "models": {
+    "xgb_probability": {
+      "rows": 144614025,
+      "mean_probability": 0.48279703886569203,
+      "prevalence": 0.13304132846036199,
+      "mean_probability_minus_prevalence": 0.34975571040533004,
+      "ece": 0.34975571040533004,
+      "mce": 0.5151499851303319,
+      "nonempty_bins": 20
+    },
+    "lstm_probability": {
+      "rows": 144614025,
+      "mean_probability": 0.6608589549324824,
+      "prevalence": 0.13304132846036199,
+      "mean_probability_minus_prevalence": 0.5278176264721204,
+      "ece": 0.5291461840968097,
+      "mce": 0.712103415873568,
+      "nonempty_bins": 20
+    },
+    "xgb_calibrated_probability": {
+      "rows": 144614025,
+      "mean_probability": 0.213511203872953,
+      "prevalence": 0.13304132846036199,
+      "mean_probability_minus_prevalence": 0.08046987541259101,
+      "ece": 0.08288513878691164,
+      "mce": 0.30365602152762683,
+      "nonempty_bins": 20
+    },
+    "lstm_calibrated_probability": {
+      "rows": 144614025,
+      "mean_probability": 0.35376074134168434,
+      "prevalence": 0.13304132846036199,
+      "mean_probability_minus_prevalence": 0.22071941288132235,
+      "ece": 0.22253498830876223,
+      "mce": 0.5166568559454061,
+      "nonempty_bins": 20
+    },
+    "ensemble_probability": {
+      "rows": 144614025,
+      "mean_probability": 0.28644096335669333,
+      "prevalence": 0.13304132846036199,
+      "mean_probability_minus_prevalence": 0.15339963489633135,
+      "ece": 0.15339963489633132,
+      "mce": 0.29977215108553984,
+      "nonempty_bins": 20
+    }
+  },
+  "locked_operating_point": {
+    "threshold": 0.108,
+    "tp": 18292292,
+    "tn": 27679772,
+    "fp": 97694611,
+    "fn": 947350,
+    "sensitivity": 0.9507605183090205,
+    "specificity": 0.22077693495010062,
+    "precision": 0.15770997868612804,
+    "npv": 0.9669072566917485,
+    "f1": 0.27054291744272546,
+    "accuracy": 0.3178949206344267,
+    "balanced_accuracy": 0.5857687266295606,
+    "predicted_positive_rate": 0.8020446357122001
+  },
+  "diagnostic_operating_point": {
+    "threshold": 0.201,
+    "tp": 16379083,
+    "tn": 55815117,
+    "fp": 69559266,
+    "fn": 2860559,
+    "sensitivity": 0.8513195307896062,
+    "specificity": 0.4451875707336482,
+    "precision": 0.1905910829168943,
+    "npv": 0.9512479583533047,
+    "f1": 0.3114545703768006,
+    "accuracy": 0.4992199062297035,
+    "balanced_accuracy": 0.6482535507616272,
+    "predicted_positive_rate": 0.594260127950937
+  },
+  "diagnostic_only": true,
+  "locked_threshold_unchanged": true,
+  "elapsed_seconds": 26.347590659999696
+}
